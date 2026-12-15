@@ -1,0 +1,7 @@
+*.exe
+*.obj
+*.pdb
+*.lib
+__pycache__/
+official-eval.dat
+source/edax-reversi-4.6/
