@@ -1,0 +1,158 @@
+{
+  "sha256": "ad48f58b3b6917a929c33da5b48a30e3580c3dbaa5fd574215b2dbce77aaf8a8",
+  "rejected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sample": {
+    "pairs": 96,
+    "games": 192,
+    "wdl": [
+      124,
+      37,
+      31
+    ],
+    "rate": 0.742188,
+    "disc": 2.802083,
+    "pairs_wdl": [
+      62,
+      29,
+      5
+    ],
+    "paired95": [
+      0.692708,
+      0.789062
+    ],
+    "disc95": [
+      2.135417,
+      3.541667
+    ],
+    "parity_within_5pp": false,
+    "book": false,
+    "mx_ms": 150,
+    "ed_ms": 150,
+    "mpv": 10,
+    "hash": 19,
+    "as_B": {
+      "wdl": [
+        64,
+        18,
+        14
+      ],
+      "rate": 0.760417,
+      "disc": 3.083333
+    },
+    "as_W": {
+      "wdl": [
+        60,
+        19,
+        17
+      ],
+      "rate": 0.723958,
+      "disc": 2.520833
+    },
+    "timing_M": {
+      "searched": {
+        "count": 4831,
+        "mean_ms": 100.05216,
+        "median_ms": 151.1903,
+        "p95_ms": 152.2362,
+        "max_ms": 253.0405
+      },
+      "early_mid_E25up": {
+        "count": 2688,
+        "mean_ms": 151.946336,
+        "median_ms": 151.55995,
+        "p95_ms": 152.6134,
+        "max_ms": 253.0405
+      },
+      "game_mean_ms": 2517.459185
+    },
+    "timing_E": {
+      "searched": {
+        "count": 4797,
+        "mean_ms": 93.399078,
+        "median_ms": 140.9215,
+        "p95_ms": 141.9665,
+        "max_ms": 181.714
+      },
+      "early_mid_E25up": {
+        "count": 2688,
+        "mean_ms": 140.665312,
+        "median_ms": 141.29125,
+        "p95_ms": 142.2531,
+        "max_ms": 181.6825
+      },
+      "game_mean_ms": 2333.518721
+    },
+    "book_info": {
+      "count": 0,
+      "games_with_hit": 0,
+      "max_hits": 0,
+      "mean_hits": 0.0,
+      "last_hit_ply_median": null,
+      "first_search_ply_median": 9.5,
+      "reentry_games": 0
+    },
+    "passes": 89,
+    "hits_game_wdl": {
+      "no_hits": {
+        "wdl": [
+          124,
+          37,
+          31
+        ],
+        "rate": 0.742188,
+        "disc": 2.802083
+      },
+      "1_3": {
+        "wdl": [
+          0,
+          0,
+          0
+        ],
+        "rate": null,
+        "disc": null
+      },
+      "4up": {
+        "wdl": [
+          0,
+          0,
+          0
+        ],
+        "rate": null,
+        "disc": null
+      }
+    }
+  },
+  "root": null,
+  "rejected": [],
+  "matched": {
+    "n": 96,
+    "mx_score_on_minus_off": -0.054688,
+    "paired95": [
+      -0.122396,
+      0.013021
+    ],
+    "disc_delta": -0.645833,
+    "disc95": [
+      -1.458333,
+      0.166667
+    ],
+    "on": {
+      "wdl": [
+        114,
+        36,
+        42
+      ],
+      "rate": 0.6875,
+      "disc": 2.15625
+    },
+    "off": {
+      "wdl": [
+        124,
+        37,
+        31
+      ],
+      "rate": 0.742188,
+      "disc": 2.802083
+    }
+  }
+}

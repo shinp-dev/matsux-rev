@@ -1,0 +1,60 @@
+{
+  "cpu": [
+    {
+      "name": "neural-reversi-6.4.0",
+      "dialect": "native",
+      "command": [
+        "./nrwrap.exe",
+        "models",
+        "1",
+        "1"
+      ],
+      "quick_depth": [
+        [
+          17,
+          11
+        ],
+        [
+          64,
+          8
+        ]
+      ],
+      "startup_timeout": 24,
+      "required_files": [
+        "models/eval-e6bbc4f6.zst",
+        "models/eval_sm-e6bbc4f6.zst"
+      ],
+      "review_depth": 10
+    },
+    {
+      "name": "edax-4.6-fallback",
+      "dialect": "edax",
+      "command": [
+        "./edax46-bench.exe",
+        "official-eval.dat",
+        "1",
+        "16"
+      ],
+      "quick_depth": 12
+    }
+  ],
+  "quick_order": [
+    "neural-reversi-6.4.0",
+    "edax-4.6-fallback"
+  ],
+  "review_order": [
+    "neural-reversi-6.4.0",
+    "edax-4.6-fallback"
+  ],
+  "exact_order": [
+    "edax-4.6-fallback",
+    "neural-reversi-6.4.0"
+  ],
+  "near_end_order": [
+    "edax-4.6-fallback",
+    "neural-reversi-6.4.0"
+  ],
+  "near_end_max": 8,
+  "exact_max": 8,
+  "exact_limit": 16
+}

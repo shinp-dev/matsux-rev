@@ -1,0 +1,16 @@
+ED12 {'n': 1000, 'optimal': 818, 'loss': 0.664, 'mae': 2.65, 'wdl_drop': 29, 'blunder6': 34, 'mean_ms': 5.0563, 'p95_ms': 11.838, 'overruns': 0, 'mean_depth': 12.0}
+NR_adaptive {'n': 1000, 'optimal': 851, 'loss': 0.498, 'mae': 2.0813, 'wdl_drop': 21, 'blunder6': 26, 'mean_ms': 3.0685, 'p95_ms': 8.032, 'overruns': 0, 'mean_depth': 8.75}
+Regret CI {'n': 1000, 'loss_reduction': 0.166, 'paired_ci95': [0.04, 0.294], 'better': 99, 'worse': 67}
+Best-score MAE CI {'n': 1000, 'loss_reduction': 0.5687, 'paired_ci95': [0.4059, 0.7318], 'better': 514, 'worse': 482}
+NR9 {'n': 1000, 'optimal': 835, 'loss': 0.55, 'mae': 2.1012, 'wdl_drop': 22, 'blunder6': 28, 'mean_ms': 3.7694, 'p95_ms': 10.218, 'overruns': 0, 'mean_depth': 9.0}
+Regret CI {'n': 1000, 'loss_reduction': 0.114, 'paired_ci95': [-0.008, 0.242], 'better': 93, 'worse': 75}
+Best-score MAE CI {'n': 1000, 'loss_reduction': 0.5487, 'paired_ci95': [0.3743, 0.7265], 'better': 501, 'worse': 498}
+NR8 {'n': 1000, 'optimal': 834, 'loss': 0.622, 'mae': 2.2696, 'wdl_drop': 25, 'blunder6': 37, 'mean_ms': 2.7527, 'p95_ms': 7.828, 'overruns': 0, 'mean_depth': 8.0}
+Regret CI {'n': 1000, 'loss_reduction': 0.042, 'paired_ci95': [-0.088, 0.17], 'better': 96, 'worse': 82}
+Best-score MAE CI {'n': 1000, 'loss_reduction': 0.3804, 'paired_ci95': [0.2113, 0.5455], 'better': 500, 'worse': 498}
+NR10 {'n': 1000, 'optimal': 836, 'loss': 0.52, 'mae': 2.0416, 'wdl_drop': 24, 'blunder6': 20, 'mean_ms': 5.7896, 'p95_ms': 17.02, 'overruns': 0, 'mean_depth': 10.0}
+Regret CI {'n': 1000, 'loss_reduction': 0.144, 'paired_ci95': [0.024, 0.27], 'better': 97, 'worse': 75}
+Best-score MAE CI {'n': 1000, 'loss_reduction': 0.6084, 'paired_ci95': [0.4499, 0.7723], 'better': 524, 'worse': 473}
+NR11 {'n': 1000, 'optimal': 864, 'loss': 0.404, 'mae': 1.9716, 'wdl_drop': 20, 'blunder6': 13, 'mean_ms': 7.9303, 'p95_ms': 23.662, 'overruns': 0, 'mean_depth': 11.0}
+Regret CI {'n': 1000, 'loss_reduction': 0.26, 'paired_ci95': [0.144, 0.382], 'better': 102, 'worse': 53}
+Best-score MAE CI {'n': 1000, 'loss_reduction': 0.6784, 'paired_ci95': [0.5055, 0.8514], 'better': 499, 'worse': 496}

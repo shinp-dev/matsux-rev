@@ -1,0 +1,160 @@
+{
+  "sha256": "06d2b9b028303fbf9e2999f68cb30f18b9c6a3c66d20d0074b4bac9a6cb2030c",
+  "rejected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sample": {
+    "pairs": 40,
+    "games": 80,
+    "wdl": [
+      43,
+      14,
+      23
+    ],
+    "rate": 0.625,
+    "disc": 1.7,
+    "pairs_wdl": [
+      18,
+      15,
+      7
+    ],
+    "paired95": [
+      0.53125,
+      0.71875
+    ],
+    "disc95": [
+      0.875,
+      2.525
+    ],
+    "parity_within_5pp": false,
+    "book": false,
+    "mx_ms": 139,
+    "ed_ms": 150,
+    "mpv": 10,
+    "hash": 19,
+    "as_B": {
+      "wdl": [
+        22,
+        6,
+        12
+      ],
+      "rate": 0.625,
+      "disc": 2.05
+    },
+    "as_W": {
+      "wdl": [
+        21,
+        8,
+        11
+      ],
+      "rate": 0.625,
+      "disc": 1.35
+    },
+    "timing_M": {
+      "searched": {
+        "count": 2000,
+        "mean_ms": 94.213331,
+        "median_ms": 140.22765,
+        "p95_ms": 141.25,
+        "max_ms": 200.9824
+      },
+      "early_mid_E25up": {
+        "count": 1120,
+        "mean_ms": 140.714817,
+        "median_ms": 140.54655,
+        "p95_ms": 141.3954,
+        "max_ms": 171.3687
+      },
+      "game_mean_ms": 2355.334397
+    },
+    "timing_E": {
+      "searched": {
+        "count": 2013,
+        "mean_ms": 93.025285,
+        "median_ms": 140.9466,
+        "p95_ms": 141.9,
+        "max_ms": 169.3406
+      },
+      "early_mid_E25up": {
+        "count": 1120,
+        "mean_ms": 140.585025,
+        "median_ms": 141.34445,
+        "p95_ms": 142.0206,
+        "max_ms": 154.6707
+      },
+      "game_mean_ms": 2340.749621
+    },
+    "book_info": {
+      "count": 0,
+      "games_with_hit": 0,
+      "max_hits": 0,
+      "mean_hits": 0.0,
+      "last_hit_ply_median": null,
+      "first_search_ply_median": 9.5,
+      "reentry_games": 0
+    },
+    "passes": 36,
+    "hits_game_wdl": {
+      "no_hits": {
+        "wdl": [
+          43,
+          14,
+          23
+        ],
+        "rate": 0.625,
+        "disc": 1.7
+      },
+      "1_3": {
+        "wdl": [
+          0,
+          0,
+          0
+        ],
+        "rate": null,
+        "disc": null
+      },
+      "4up": {
+        "wdl": [
+          0,
+          0,
+          0
+        ],
+        "rate": null,
+        "disc": null
+      }
+    }
+  },
+  "root": null,
+  "rejected": [],
+  "selection": "outside primary; seeded book-only continuation at least through ply 24; all 40 eligible starts retained",
+  "tie": "book-stress-v1",
+  "matched": {
+    "n": 40,
+    "mx_score_on_minus_off": -0.0875,
+    "paired95": [
+      -0.2125,
+      0.04375
+    ],
+    "disc_delta": -1.15,
+    "disc95": [
+      -2.175,
+      -0.1
+    ],
+    "on": {
+      "wdl": [
+        33,
+        20,
+        27
+      ],
+      "rate": 0.5375,
+      "disc": 0.55
+    },
+    "off": {
+      "wdl": [
+        43,
+        14,
+        23
+      ],
+      "rate": 0.625,
+      "disc": 1.7
+    }
+  }
+}

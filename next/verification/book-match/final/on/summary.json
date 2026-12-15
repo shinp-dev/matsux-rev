@@ -1,0 +1,435 @@
+{
+  "sha256": "d3167b6c323bbc49f0a8c3a87a842d512e395852956e71195d2823275b1f8e99",
+  "rejected_sha256": "0314185c426ecfe1694ff0e4b86a2081136dcebef51bfd2bbe1d035cc9e91b61",
+  "sample": {
+    "pairs": 160,
+    "games": 320,
+    "wdl": [
+      180,
+      62,
+      78
+    ],
+    "rate": 0.659375,
+    "disc": 2.025,
+    "pairs_wdl": [
+      86,
+      53,
+      21
+    ],
+    "paired95": [
+      0.615625,
+      0.704688
+    ],
+    "disc95": [
+      1.55625,
+      2.49375
+    ],
+    "parity_within_5pp": false,
+    "book": true,
+    "mx_ms": 150,
+    "ed_ms": 150,
+    "mpv": 10,
+    "hash": 19,
+    "as_B": {
+      "wdl": [
+        92,
+        28,
+        40
+      ],
+      "rate": 0.6625,
+      "disc": 2.3
+    },
+    "as_W": {
+      "wdl": [
+        88,
+        34,
+        38
+      ],
+      "rate": 0.65625,
+      "disc": 1.75
+    },
+    "timing_M": {
+      "searched": {
+        "count": 8056,
+        "mean_ms": 101.566112,
+        "median_ms": 151.25935,
+        "p95_ms": 153.2266,
+        "max_ms": 229.0087
+      },
+      "early_mid_E25up": {
+        "count": 4480,
+        "mean_ms": 152.850097,
+        "median_ms": 151.62995,
+        "p95_ms": 155.7453,
+        "max_ms": 229.0087
+      },
+      "game_mean_ms": 2556.927803
+    },
+    "timing_E": {
+      "searched": {
+        "count": 7179,
+        "mean_ms": 89.71679,
+        "median_ms": 140.9563,
+        "p95_ms": 142.499,
+        "max_ms": 225.7254
+      },
+      "early_mid_E25up": {
+        "count": 3692,
+        "mean_ms": 141.513049,
+        "median_ms": 141.43795,
+        "p95_ms": 144.7544,
+        "max_ms": 225.7254
+      },
+      "game_mean_ms": 2013.077718
+    },
+    "book_info": {
+      "count": 788,
+      "games_with_hit": 307,
+      "max_hits": 6,
+      "mean_hits": 2.4625,
+      "last_hit_ply_median": 14,
+      "first_search_ply_median": 15.0,
+      "reentry_games": 3
+    },
+    "passes": 152,
+    "hits_game_wdl": {
+      "no_hits": {
+        "wdl": [
+          9,
+          0,
+          4
+        ],
+        "rate": 0.692308,
+        "disc": 1.076923
+      },
+      "1_3": {
+        "wdl": [
+          136,
+          50,
+          58
+        ],
+        "rate": 0.659836,
+        "disc": 2.065574
+      },
+      "4up": {
+        "wdl": [
+          35,
+          12,
+          16
+        ],
+        "rate": 0.650794,
+        "disc": 2.063492
+      }
+    }
+  },
+  "root": {
+    "pairs": 1,
+    "games": 2,
+    "wdl": [
+      0,
+      2,
+      0
+    ],
+    "rate": 0.5,
+    "disc": 0.0,
+    "pairs_wdl": [
+      0,
+      1,
+      0
+    ],
+    "paired95": null,
+    "disc95": null,
+    "parity_within_5pp": false,
+    "book": true,
+    "mx_ms": 150,
+    "ed_ms": 150,
+    "mpv": 10,
+    "hash": 19,
+    "as_B": {
+      "wdl": [
+        0,
+        1,
+        0
+      ],
+      "rate": 0.5,
+      "disc": 0.0
+    },
+    "as_W": {
+      "wdl": [
+        0,
+        1,
+        0
+      ],
+      "rate": 0.5,
+      "disc": 0.0
+    },
+    "timing_M": {
+      "searched": {
+        "count": 59,
+        "mean_ms": 108.231875,
+        "median_ms": 151.2013,
+        "p95_ms": 165.457,
+        "max_ms": 184.5243
+      },
+      "early_mid_E25up": {
+        "count": 36,
+        "mean_ms": 153.061853,
+        "median_ms": 151.51935,
+        "p95_ms": 165.457,
+        "max_ms": 182.4664
+      },
+      "game_mean_ms": 3192.84105
+    },
+    "timing_E": {
+      "searched": {
+        "count": 15,
+        "mean_ms": 7.272407,
+        "median_ms": 1.4813,
+        "p95_ms": 55.3084,
+        "max_ms": 55.3084
+      },
+      "early_mid_E25up": {
+        "count": 0
+      },
+      "game_mean_ms": 56.89325
+    },
+    "book_info": {
+      "count": 41,
+      "games_with_hit": 2,
+      "max_hits": 21,
+      "mean_hits": 20.5,
+      "last_hit_ply_median": 40.5,
+      "first_search_ply_median": 42.5,
+      "reentry_games": 0
+    },
+    "passes": 2,
+    "hits_game_wdl": {
+      "no_hits": {
+        "wdl": [
+          0,
+          0,
+          0
+        ],
+        "rate": null,
+        "disc": null
+      },
+      "1_3": {
+        "wdl": [
+          0,
+          0,
+          0
+        ],
+        "rate": null,
+        "disc": null
+      },
+      "4up": {
+        "wdl": [
+          0,
+          2,
+          0
+        ],
+        "rate": 0.5,
+        "disc": 0.0
+      }
+    }
+  },
+  "rejected": [
+    [
+      "primary",
+      1
+    ],
+    [
+      "primary",
+      2
+    ],
+    [
+      "primary",
+      3
+    ],
+    [
+      "primary",
+      4
+    ],
+    [
+      "primary",
+      5
+    ],
+    [
+      "primary",
+      7
+    ],
+    [
+      "primary",
+      8
+    ],
+    [
+      "primary",
+      31
+    ],
+    [
+      "primary",
+      32
+    ],
+    [
+      "primary",
+      33
+    ],
+    [
+      "primary",
+      34
+    ],
+    [
+      "primary",
+      35
+    ],
+    [
+      "primary",
+      37
+    ],
+    [
+      "primary",
+      38
+    ],
+    [
+      "primary",
+      39
+    ],
+    [
+      "primary",
+      76
+    ],
+    [
+      "primary",
+      157
+    ],
+    [
+      "primary",
+      160
+    ],
+    [
+      "p1",
+      1
+    ]
+  ],
+  "initial_before_recheck": {
+    "pairs": 160,
+    "games": 320,
+    "wdl": [
+      178,
+      59,
+      83
+    ],
+    "rate": 0.648438,
+    "disc": 1.86875,
+    "pairs_wdl": [
+      83,
+      53,
+      24
+    ],
+    "paired95": [
+      0.603125,
+      0.695312
+    ],
+    "disc95": [
+      1.3875,
+      2.35625
+    ],
+    "parity_within_5pp": false,
+    "book": true,
+    "mx_ms": 150,
+    "ed_ms": 150,
+    "mpv": 10,
+    "hash": 19,
+    "as_B": {
+      "wdl": [
+        92,
+        25,
+        43
+      ],
+      "rate": 0.653125,
+      "disc": 2.1875
+    },
+    "as_W": {
+      "wdl": [
+        86,
+        34,
+        40
+      ],
+      "rate": 0.64375,
+      "disc": 1.55
+    },
+    "timing_M": {
+      "searched": {
+        "count": 8054,
+        "mean_ms": 118.593752,
+        "median_ms": 151.2818,
+        "p95_ms": 156.2718,
+        "max_ms": 5334.981
+      },
+      "early_mid_E25up": {
+        "count": 4480,
+        "mean_ms": 177.606078,
+        "median_ms": 151.65735,
+        "p95_ms": 166.76,
+        "max_ms": 5334.981
+      },
+      "game_mean_ms": 2984.857452
+    },
+    "timing_E": {
+      "searched": {
+        "count": 7171,
+        "mean_ms": 90.2344,
+        "median_ms": 140.9614,
+        "p95_ms": 143.138,
+        "max_ms": 345.3269
+      },
+      "early_mid_E25up": {
+        "count": 3693,
+        "mean_ms": 142.098758,
+        "median_ms": 141.4553,
+        "p95_ms": 147.9251,
+        "max_ms": 345.3269
+      },
+      "game_mean_ms": 2022.531713
+    },
+    "book_info": {
+      "count": 787,
+      "games_with_hit": 306,
+      "max_hits": 6,
+      "mean_hits": 2.459375,
+      "last_hit_ply_median": 14.0,
+      "first_search_ply_median": 15.0,
+      "reentry_games": 3
+    },
+    "passes": 163,
+    "hits_game_wdl": {
+      "no_hits": {
+        "wdl": [
+          10,
+          0,
+          4
+        ],
+        "rate": 0.714286,
+        "disc": 1.142857
+      },
+      "1_3": {
+        "wdl": [
+          133,
+          47,
+          63
+        ],
+        "rate": 0.644033,
+        "disc": 1.884774
+      },
+      "4up": {
+        "wdl": [
+          35,
+          12,
+          16
+        ],
+        "rate": 0.650794,
+        "disc": 1.968254
+      }
+    }
+  }
+}

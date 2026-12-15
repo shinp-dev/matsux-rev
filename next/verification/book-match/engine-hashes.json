@@ -1,0 +1,46 @@
+{
+  "Edax 4.6 benchmark wrapper source": {
+    "sha256": "afdc993ae3fde799ee76449ee52393712099498de1f9974e4c567148763d9b68",
+    "bytes": 6621
+  },
+  "Edax evaluation data": {
+    "sha256": "f8b2299612d9fa4414157e70e932636e33111c2602d0c2fc382a7d90ef21b792",
+    "bytes": 13952436
+  },
+  "Linux Edax 4.6": {
+    "sha256": "2ce21a201fee5ee3704644860eef635d0cb7f15379e40231cfcc7709a1df1c48",
+    "bytes": 646240
+  },
+  "Linux NR wrapper": {
+    "sha256": "22344b99251eb9886f2c2edce367ba1381cd51985a21781f311947b981b7e309",
+    "bytes": 18628016
+  },
+  "MatsuX original config": {
+    "sha256": "c101306697fbe5333b4a6b2630aab7d660c3e43c4c82d7da241189bec537dfa3",
+    "bytes": 1058
+  },
+  "MatsuX router": {
+    "sha256": "3f46df5079af17ed23e5f808373eff7a8c994513031d4cd19d3fc351abc58412",
+    "bytes": 18440
+  },
+  "XOT 10784": {
+    "sha256": "ccbeb0ed7b7ae23de20013a3992b9a6ede77610bbb5cacda82ccbaedaab72530",
+    "bytes": 183328
+  },
+  "book helper": {
+    "sha256": "6e72ab8de65d3e53c4ec72cf508c3ed2acf1156a9f3d8f2a4f5b5233e18563d3",
+    "bytes": 1715
+  },
+  "eval-e6bbc4f6.zst": {
+    "sha256": "bfc7e581500bc20d6fbe77d0155f988e6c010d407470bb1cfca4ceb3ffe95c41",
+    "bytes": 173837083
+  },
+  "eval_sm-e6bbc4f6.zst": {
+    "sha256": "af43393d3c0b92132a3f422e7c40f75089fa8aa96725c108dc3e50fcc9dd5041",
+    "bytes": 84130534
+  },
+  "ε3 Depth40": {
+    "sha256": "322045f3de8ddcd7f84a944bf9b750c6c439ede340f15b78255f8118183897df",
+    "bytes": 182834920
+  }
+}

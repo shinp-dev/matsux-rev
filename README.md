@@ -1,3 +1,10 @@
+## MatsuX Next（別構成の試験版）
+
+ブックなしで動く新しい解析ソフトを [`next/`](next/README.md) に追加しました。旧版の使い方はこの下に残しています。
+
+- [Windows x64 試験版](https://github.com/shinp-dev/matsux-rev/releases/tag/v0.2.0-preview.1)
+- [Edax 4.6 ＋ ε3 Depth 40との対局ベンチ](next/verification/book-match/README.md)
+
 # MatsuX Rev
 
 [Windows x64 試験版 v0.1.0-preview.1](https://github.com/shinp-dev/matsux-rev/releases/tag/v0.1.0-preview.1) から ZIP を取得できます。SHA-256: a77a9ad2841f310e9496a47782b76eceb2f5c2f699ee8c31f7c6dfcbcfdcc50a

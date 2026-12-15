@@ -1,0 +1,91 @@
+{
+  "games_sha256": "d3167b6c323bbc49f0a8c3a87a842d512e395852956e71195d2823275b1f8e99",
+  "book_sha256": "322045f3de8ddcd7f84a944bf9b750c6c439ede340f15b78255f8118183897df",
+  "normal_B": {
+    "decisions_through_ply_41": 21,
+    "covered": 21,
+    "matches_top": 21,
+    "including_leaf": 1,
+    "tied_top": 10,
+    "listed_lower": 0,
+    "unlisted_move": 0,
+    "outside": 0,
+    "games_with_book_node": 1,
+    "listed_deficit_histogram": {}
+  },
+  "normal_W": {
+    "decisions_through_ply_41": 20,
+    "covered": 20,
+    "matches_top": 20,
+    "including_leaf": 0,
+    "tied_top": 10,
+    "listed_lower": 0,
+    "unlisted_move": 0,
+    "outside": 0,
+    "games_with_book_node": 1,
+    "listed_deficit_histogram": {}
+  },
+  "xot": {
+    "decisions_through_ply_41": 5280,
+    "covered": 844,
+    "matches_top": 725,
+    "including_leaf": 111,
+    "tied_top": 79,
+    "listed_lower": 73,
+    "unlisted_move": 46,
+    "outside": 4436,
+    "games_with_book_node": 310,
+    "listed_deficit_histogram": {
+      "1": 30,
+      "2": 33,
+      "4": 2,
+      "3": 8
+    }
+  },
+  "xot_9_12": {
+    "decisions_through_ply_41": 640,
+    "covered": 551,
+    "matches_top": 481,
+    "including_leaf": 20,
+    "tied_top": 52,
+    "listed_lower": 47,
+    "unlisted_move": 23,
+    "outside": 89,
+    "games_with_book_node": 310,
+    "listed_deficit_histogram": {
+      "2": 21,
+      "1": 20,
+      "4": 1,
+      "3": 5
+    }
+  },
+  "xot_13_20": {
+    "decisions_through_ply_41": 1280,
+    "covered": 292,
+    "matches_top": 243,
+    "including_leaf": 90,
+    "tied_top": 26,
+    "listed_lower": 26,
+    "unlisted_move": 23,
+    "outside": 988,
+    "games_with_book_node": 189,
+    "listed_deficit_histogram": {
+      "1": 10,
+      "2": 12,
+      "3": 3,
+      "4": 1
+    }
+  },
+  "xot_21_41": {
+    "decisions_through_ply_41": 3360,
+    "covered": 1,
+    "matches_top": 1,
+    "including_leaf": 1,
+    "tied_top": 1,
+    "listed_lower": 0,
+    "unlisted_move": 0,
+    "outside": 3359,
+    "games_with_book_node": 1,
+    "listed_deficit_histogram": {}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "book_sha256": "322045f3de8ddcd7f84a944bf9b750c6c439ede340f15b78255f8118183897df",
+  "pairs": 40,
+  "games": 80,
+  "rows_scanned": 4144694,
+  "decisions": 2004,
+  "confirmed_top_book_moves": 633,
+  "confirmed_misses": 1371,
+  "unique_matched_book_nodes": 541,
+  "deepest_hit_placement": 41,
+  "mismatches": 0,
+  "subsets": {
+    "xot": {
+      "games": 80,
+      "book_hits": 633,
+      "confirmed_misses": 1371,
+      "games_with_hit": 80,
+      "deepest_hit_placement": 41
+    }
+  },
+  "games_sha256": "426013983a285c49f754b0971d47faa7581ae0a95c07564c751242aa9428129d"
+}
